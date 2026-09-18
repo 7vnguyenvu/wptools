@@ -12,7 +12,9 @@
   </div>
 </div>
 <div class="button-group">
-  <button onclick="processUrls()">Bắt đầu load URLs</button>
+  <button id="processUrlsBtn" onclick="processUrls()">Bắt đầu load URLs</button>
+  <button id="pauseBtn" style="--bgcolor:#ff9800;--bgcolor-hover:#e68900;display:none" onclick="togglePause()">Tạm ngưng</button>
+  <button id="stopBtn" style="--bgcolor:#f44336;--bgcolor-hover:#d32f2f;display:none" onclick="stopProcessing()">Dừng</button>
   <button id="copyTableBtn" style="--bgcolor:#4CAF50;display:none">Copy bảng dữ liệu</button>
   <button id="exportCsvBtn" style="--bgcolor:#4CAF50;display:none">Xuất CSV</button>
   <button id="retryError" style="--bgcolor:#d38200;display:none">Thử lại các URL lỗi</button>
